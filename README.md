@@ -7,5 +7,5 @@ Feito em:
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="javascript logo"  />
     <img width="12" />
 </div>
-
+<br>
 Django é um jogo de aventuras onde a personagem fica rodando num mundo cheio de desafio e obstaculo que ele enconttra no caminho.
