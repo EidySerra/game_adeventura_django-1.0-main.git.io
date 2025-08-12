@@ -9,3 +9,7 @@ Feito em:
 </div>
 <br>
 Django é um jogo de aventuras onde a personagem fica rodando num mundo cheio de desafio e obstaculo que ele enconttra no caminho.
+
+<h2> Link do jogo </h2>
+<br>
+http://game_adeventura_django-1.0-main.git.io/
